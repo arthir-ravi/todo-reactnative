@@ -1,0 +1,16 @@
+{
+    "translation":{
+        "name_is_required": "Name is required",
+        "email_is_required": "Email is required",
+        "enter_a_valid_email": "Enter a valid email",
+        "password_required": "Password is required",
+        "password_min_length": "Password must be at least 8 characters and include uppercase, lowercase, number, and special characters.",
+        "password_must_match": "Password must match",
+        "login_title": "Login to your account",
+        "register_title": "Create a new account",
+        "login_button": "Login",
+        "register_button": "Register",
+        "already_have_account": "Already have an account? Login",
+        "dont_have_account": "Don't have an account? Register"
+    }
+}
